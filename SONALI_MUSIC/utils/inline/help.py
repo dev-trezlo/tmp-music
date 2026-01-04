@@ -51,6 +51,7 @@ def help_back_markup(_):
         [
             [
                 InlineKeyboardButton(text=_["BACK_BUTTON"], callback_data=f"settings_back_helper",),
+                InlineKeyboardButton(text="🏠 Home", callback_data=f"start_back",),
             ]
         ]
     )

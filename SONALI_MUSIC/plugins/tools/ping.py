@@ -71,10 +71,10 @@ async def ping_com(client, message: Message, _):
         ],
         [
             InlineKeyboardButton(
-                text="• ɢʀᴏᴜᴘ •", url=f"https://t.me/+ijVUQc7TNEUwNmNl",
+                text="• ɢʀᴏᴜᴘ •", url=f"https://t.me/CoolBotzSup",
             ),
             InlineKeyboardButton(
-                text="• ᴍᴏʀᴇ •", url=f"https://t.me/ShiriUpdate",
+                text="• ᴍᴏʀᴇ •", url=f"https://t.me/CoolBotz",
             )
         ],
         [

@@ -13,7 +13,7 @@ start_txt = """**
  
 ❉ ᴘᴧʜʟє ᴘᴧᴘᴧ ʙσʟ ʀєᴘᴏ ᴏᴡηєʀ ᴋᴏ 
 
-✼ || [˹ᴧᴠєɴɢєʀs ɴᴇᴛᴡσʀᴋ˼](https://t.me/AvengersNetwork) ||
+✼ || [˹⏤͟͞𝘼 𝙓 𝘾 𝙉 𝜩 ⚡️! ɴᴇᴛᴡσʀᴋ˼](https://t.me/CoolBotz) ||
  
 ❊ ʀᴜη 24x7 ʟᴧɢ ϝʀєє ᴡɪᴛʜσᴜᴛ sᴛσᴘ**
 """
@@ -28,11 +28,11 @@ async def start(_, msg):
           InlineKeyboardButton("✙ ᴧᴅᴅ ϻє вᴧʙʏ ✙", url=f"https://t.me/{BOT_USERNAME}?startgroup=true")
         ],
         [
-          InlineKeyboardButton("• ʜєʟᴘ •", url="https://t.me/ShiriUpdate"),
-          InlineKeyboardButton("• 𝛅ᴜᴘᴘσʀᴛ •", url="https://t.me/+ijVUQc7TNEUwNmNl"),
+          InlineKeyboardButton("• ʜєʟᴘ •", url="https://t.me/CoolBotz"),
+          InlineKeyboardButton("• 𝛅ᴜᴘᴘσʀᴛ •", url="https://t.me/CoolBotzSup"),
           ],
 [
-InlineKeyboardButton("• ϻᴧɪη ʙσᴛ •", url=f"https://t.me/ShiriMusicBot"),
+InlineKeyboardButton("• ϻᴧɪη ʙσᴛ •", url=f"https://t.me/Shigaraki_probot"),
 
         ]]
     

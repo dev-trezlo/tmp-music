@@ -75,10 +75,10 @@ def aq_markup(_, chat_id):
         ],
        # [
            # InlineKeyboardButton(
-               # text="˹❍ᴡηєʀ ᴀʙσᴜᴛ˼ ", url=f"https://t.me/AvengersNetwork"
+               # text="˹❍ᴡηєʀ ᴀʙσᴜᴛ˼ ", url=f"https://t.me/CoolBotz"
            # ),
            # InlineKeyboardButton(
-           #     text="˹ᴄʜᴧᴛ ɢʀσᴜᴘ˼", url=f"https://t.me/+ijVUQc7TNEUwNmNl"
+           #     text="˹ᴄʜᴧᴛ ɢʀσᴜᴘ˼", url=f"https://t.me/CoolBotzSup"
            # ),
        # ],
       ]
